@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd"><plist version="1.0">  <dict>    <key>PayloadDisplayName</key>    <string>Locket Gold VIP [Truong_son]</string>    <key>PayloadDescription</key>    <string>Cấu hình Locket Gold VIP (Camera Filter) chia sẻ bởi Truong_son. Cài xong: Cài đặt -&gt; Cài đặt chung -&gt; Giới thiệu -&gt; Cài đặt tin cậy chứng nhận -&gt; Bật &quot;LocketProxy CA&quot;.</string>
+
+    <key>PayloadIdentifier</key>
+    <string>com.locketgold.vip.a2545.config</string>
+    <key>PayloadOrganization</key>
+    <string>Locket Gold VIP</string>
+    <key>PayloadType</key>
+    <string>Configuration</string>
+    <key>PayloadUUID</key>
+    <string>E5CA3D73-9C9E-4A9E-B271-6C254E15628A</string>
+    <key>PayloadVersion</key>
+    <integer>1</integer>
+    <key>PayloadRemovalDisallowed</key>
+    <false />
+    <key>PayloadContent</key>
+    <array>
+
+      <!-- â‘  Trust CA Certificate -->
+      <dict>
+        <key>PayloadType</key>
+        <string>com.apple.security.root</string>
+        <key>PayloadIdentifier</key>
+        <string>com.locketgold.vip.a2545.ca</string>
+        <key>PayloadUUID</key>
+        <string>473D278B-3276-493F-9862-6A4B9D314CC4</string>
+        <key>PayloadVersion</key>
+        <integer>1</integer>
+        <key>PayloadDisplayName</key>
+        <string>LocketProxy CA</string>
+        <key>PayloadCertificateFileName</key>
+        <string>LocketProxyCA.cer</string>
+        <key>PayloadContent</key>
+        <data>
+MIIDCTCCAfGgAwIBAgIBATANBgkqhkiG9w0BAQsFADA/MRcwFQYDVQQDEw5Mb2Nr
+ZXRQcm94eSBDQTEXMBUGA1UEChMOTG9jYWwgUmVzZWFyY2gxCzAJBgNVBAYTAlZO
+MB4XDTI2MDkyNjA0NDQ0MloXDTM2MDkyNjA0NDQ0MlowPzEXMBUGA1UEAxMOTG9j
+a2V0UHJveHkgQ0ExFzAVBgNVBAoTDkxvY2FsIFJlc2VhcmNoMQswCQYDVQQGEwJW
+TjCCASIwDQYJKoZIhvcNAQEBBQADggEPADCCAQoCggEBAKUdiV8qKFTA9twV9HT9
+zIsnYWakTT0lHJcQsITUPJ75hUuPRXWdfglj9gLVTwwjRru2n65T3oHAy1j+Odv5
+p7pThkZlSHhnD245L1/H+5ncUeb7FHZpUoW9ITr4V9vRg+AIF/qaVyVKgOD6BUrg
+ufCcm1CNhBEzoURk7JfW5URGhY6B6vNxcEaekRVMVpFHrIQ/WwI1bwCBeB1v8Ggn
+YBJZtnDcKfP3KO4hItW+dGnIl+9SVQ6mPxXArhysxJgs0olTl9bSBDb+7GTWpMGT
+7pJPEuhLX1Byv609XDKf/Hexa8+3eckUx97H7jKZUmEtdQuinSzKke6pS0YQR1IH
+CjsCAwEAAaMQMA4wDAYDVR0TBAUwAwEB/zANBgkqhkiG9w0BAQsFAAOCAQEAldf0
+/QHRK611YDQ8PhjJMz8tyR+1WMjxWXrp8aWdm/Fz2HUJ8uowwkF7aQDeLjG9HoGZ
+0fmVKoOK3slY5V+nENXDL+lUIi9hrs/+YZLIwYWaYpnebHQeWhvFo4tUrydmYe9V
+3chTtfYlOo6hYIFADDfq1uyox4GYJsEwAE8iyhgt42uQCM9ukdCIZk7dTnm2aSU6
+HvMOqs3b4hFyuA9K/G/i2Yicw/haX9XIbCd2n//mR1BLLx8M6gyUt+ZFESObVeDO
+wpuVxXdvHjqioW/R4WbGMIDl0S25JUPqTOcAtnAZq5gDAWZqUILCrNztNrUie6eP
+qpv4tIzmciB8o+HdmQ==
+        </data>
+      </dict>
+
+      <!-- â‘¡ DNS over HTTPS cÃ³ mÃ£ xÃ¡c thá»±c riÃªng cá»§a VIP user -->
+      <dict>
+        <key>PayloadType</key>
+        <string>com.apple.dnsSettings.managed</string>
+        <key>PayloadIdentifier</key>
+        <string>com.locketgold.vip.a2545.dns</string>
+        <key>PayloadUUID</key>
+        <string>A3981CEF-EA67-4614-A46A-724B2D85F256</string>
+        <key>PayloadVersion</key>
+        <integer>1</integer>
+        <key>PayloadDisplayName</key>
+        <string>Locket Gold VIP DNS</string>
+        <key>DNSSettings</key>
+        <dict>
+          <key>DNSProtocol</key>
+          <string>HTTPS</string>
+          <key>ServerURL</key>
+          <string>https://dns.nodns.vn/dns-query-vip?u=USNGWImprSdOcyoozxsBWBpqwGt2&amp;t=8144e0fb719b4508</string>
+          <key>SupplementalMatchDomains</key>
+          <array>
+            <string>api.revenuecat.com</string>
+            <string>revenuecat.com</string>
+            <string>firebaseremoteconfig.googleapis.com</string>
+            <string>firebaseremoteconfigrealtime.googleapis.com</string>
+            <string>firebaselogging.googleapis.com</string>
+            <string>adsbynimbus.com</string>
+            <string>locketlabs-locketcamera.adsbynimbus.com</string>
+            <string>api.locketcamera.com</string>
+            <string>firestore.googleapis.com</string>
+          </array>
+        </dict>
+      </dict>
+
+    </array>
+  </dict>
+</plist> 
